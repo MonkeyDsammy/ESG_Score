@@ -1,0 +1,97 @@
+{
+    "principles": {
+        "1": {
+            "name": "Businesses should conduct and govern themselves with integrity",
+            "essential_indicators": [
+                "Number of corruption cases",
+                "Board diversity (%)"
+            ],
+            "leadership_indicators": [
+                "Anti-corruption training programs",
+                "Ethics audits conducted"
+            ]
+        },
+        "2": {
+            "name": "Businesses should provide goods and services sustainably",
+            "essential_indicators": [
+                "% of sustainable products",
+                "Energy consumption"
+            ],
+            "leadership_indicators": [
+                "Life cycle assessments",
+                "R&D for eco-friendly products"
+            ]
+        },
+        "3": {
+            "name": "Businesses should promote employee well-being",
+            "essential_indicators": [
+                "Employee turnover rate",
+                "Training hours"
+            ],
+            "leadership_indicators": [
+                "Wellness programs",
+                "Employee satisfaction surveys"
+            ]
+        },
+        "4": {
+            "name": "Businesses should respect stakeholder interests",
+            "essential_indicators": [
+                "Stakeholder complaints resolved",
+                "Engagement forums"
+            ],
+            "leadership_indicators": [
+                "Stakeholder impact assessments"
+            ]
+        },
+        "5": {
+            "name": "Businesses should respect human rights",
+            "essential_indicators": [
+                "Human rights violations reported",
+                "Grievance mechanisms"
+            ],
+            "leadership_indicators": [
+                "Human rights training"
+            ]
+        },
+        "6": {
+            "name": "Businesses should respect and restore the environment",
+            "essential_indicators": [
+                "GHG emissions (tons)",
+                "Water usage"
+            ],
+            "leadership_indicators": [
+                "Net-zero commitments",
+                "Biodiversity initiatives"
+            ]
+        },
+        "7": {
+            "name": "Businesses should influence public policy responsibly",
+            "essential_indicators": [
+                "Policy advocacy disclosures"
+            ],
+            "leadership_indicators": [
+                "Transparent lobbying reports"
+            ]
+        },
+        "8": {
+            "name": "Businesses should support inclusive growth",
+            "essential_indicators": [
+                "CSR spend",
+                "Community projects"
+            ],
+            "leadership_indicators": [
+                "Social impact assessments"
+            ]
+        },
+        "9": {
+            "name": "Businesses should engage with customers responsibly",
+            "essential_indicators": [
+                "Customer complaints resolved",
+                "Product safety incidents"
+            ],
+            "leadership_indicators": [
+                "Customer feedback integration"
+            ]
+        }
+    }
+}

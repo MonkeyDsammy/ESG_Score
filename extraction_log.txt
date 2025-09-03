@@ -1,0 +1,7 @@
+CIPLA_2024-25_ESG: ERROR Exceeded retry attempts due to rate limits.
+DivisLab_2024-25_ESG: ERROR Exceeded retry attempts due to rate limits.
+CIPLA_2024-25_ESG: saved extracted\CIPLA_2024-25_ESG_metrics.json, nulls=67
+DivisLab_2024-25_ESG: saved extracted\DivisLab_2024-25_ESG_metrics.json, nulls=62
+LaurusLabs_2024-25_ESG: saved extracted\LaurusLabs_2024-25_ESG_metrics.json, nulls=62
+SunPharma_2024-25_ESG: saved extracted\SunPharma_2024-25_ESG_metrics.json, nulls=62
+Zydus_2024-25_ESG: saved extracted\Zydus_2024-25_ESG_metrics.json, nulls=66
